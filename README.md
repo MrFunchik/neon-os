@@ -4,6 +4,8 @@
 
 Console mini-OS and a collection of neon mini-games for Windows built with open-source `.bat` + PowerShell scripts.
 
+Страница проекта и скачивание на itch.io / Download page on itch.io: [NEON OS v1.7 on itch.io](https://mr-funchik.itch.io/neon-os)
+
 ## Что внутри / What's inside
 
 - **Оболочка `NEON OS v1.7`** (`mini_os.bat`): рабочий стол, часы в реальном времени, смена языка (`RU / EN`), темы оформления, встроенные анимированные обои и поддержка своих `.png / .jpg / .bmp` (`[W]`), скрытие рамки (`[H]`), просмотр фото и запуск видео (`[V]`).
